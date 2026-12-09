@@ -65,6 +65,7 @@ duckdns.log
 # Секреты — никогда не коммитить!
 *.token
 secrets.*
+.last_ip
 
 # Исполняемые файлы
 *.exe
