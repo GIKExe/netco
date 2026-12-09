@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExeHost — доступ к модели Qwen</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #0f1117;
+            color: #e4e6eb;
+            line-height: 1.6;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+        header {
+            text-align: center;
+            padding: 80px 20px 50px;
+            background: linear-gradient(180deg, #161a25 0%, #0f1117 100%);
+        }
+        header h1 {
+            font-size: 2.6rem;
+            background: linear-gradient(90deg, #6c9eff, #a78bfa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 12px;
+        }
+        header p { color: #9aa0ac; font-size: 1.15rem; }
+        .badge {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 6px 16px;
+            border: 1px solid #2d3348;
+            border-radius: 999px;
+            color: #7dd3a8;
+            font-size: 0.85rem;
+            background: #131824;
+        }
+        section { padding: 40px 0; }
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 18px;
+            color: #cdd3de;
+        }
+        .card {
+            background: #161a25;
+            border: 1px solid #232838;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 18px;
+        }
+        .card h3 { color: #9ec1ff; margin-bottom: 8px; font-size: 1.05rem; }
+        .contact {
+            text-align: center;
+            padding: 30px;
+        }
+        .contact a {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 12px 28px;
+            background: linear-gradient(90deg, #4a7fe8, #8b6ce8);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: opacity 0.2s;
+        }
+        .contact a:hover { opacity: 0.85; }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #5a6170;
+            font-size: 0.85rem;
+            border-top: 1px solid #1c2130;
+        }
+        ul { padding-left: 22px; }
+        li { margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ExeHost</h1>
+            <p>Персональный доступ к языковой модели Qwen 35B</p>
+            <span class="badge">&#128274; Защищённое соединение &bull; Qwen 4 35B A3B</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Что это?</h2>
+            <div class="card">
+                <p>Этот сайт предоставляет доступ к языковой модели <strong>Qwen 4 35B A3B</strong>,
+                запущенной на производительном ПК. Модель работает в формате,
+                совместимом с популярными API, и доступна через защищённое HTTPS-соединение.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Как получить доступ?</h2>
+            <div class="card contact">
+                <p>Доступ к модели выдаётся автором сервиса лично.
+                Если вам нужна модель &mdash; напишите мне, и мы договоримся.</p>
+                <a href="https://t.me/gikexe" target="_blank">Написать в Telegram: @gikexe</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>О модели</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>Модель:</strong> Qwen 4 35B A3B</li>
+                    <li><strong>Тип:</strong> языковая модель (LLM)</li>
+                    <li><strong>Доступ:</strong> по индивидуальному токену</li>
+                    <li><strong>Работа:</strong> круглосуточно, на производительном ПК</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>ExeHost &mdash; частный сервис. Все права защищены.</p>
+    </footer>
+</body>
+</html>

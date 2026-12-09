@@ -1,0 +1,16 @@
+# Caddyfile для exehost.duckdns.org
+# API модели проксируется на /v1/*, остальное — статическая страница.
+
+exehost.duckdns.org {
+    # API модели: все запросы к /v1/... уходят на локальную модель
+    handle_path /v1/* {
+        reverse_proxy localhost:8888
+    }
+
+    # Только index.html по точному пути / — из текущей папки, где запущен Caddy
+    @home path /
+    handle @home {
+        root * .
+        file_server
+    }
+}
