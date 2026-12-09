@@ -3,7 +3,8 @@
 
 exehost.duckdns.org {
     # API модели: все запросы к /v1/... уходят на локальную модель
-    handle_path /v1/* {
+    # (handle, а не handle_path — путь /v1 сохраняется целиком)
+    handle /v1/* {
         reverse_proxy localhost:8888
     }
 
@@ -12,5 +13,10 @@ exehost.duckdns.org {
     handle @home {
         root * .
         file_server
+    }
+
+    # Все остальные пути — понятный ответ 404 вместо пустой страницы
+    handle {
+        respond "404 — страница не найдена" 404
     }
 }
