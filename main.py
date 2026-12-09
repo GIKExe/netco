@@ -192,10 +192,13 @@ def main() -> None:
 
     if "--loop" in sys.argv:
         logger.info("Запущен цикл проверки, интервал %d сек", INTERVAL_SEC)
-        while True:
-            check_once(token)
-            trim_log()
-            time.sleep(INTERVAL_SEC)
+        try:
+            while True:
+                check_once(token)
+                trim_log()
+                time.sleep(INTERVAL_SEC)
+        except KeyboardInterrupt:
+            logger.info("Получен сигнал остановки (Ctrl+C), завершаюсь...")
     else:
         check_once(token)
         trim_log()
