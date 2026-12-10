@@ -1,22 +1,15 @@
-# Caddyfile для exehost.duckdns.org
-# API модели проксируется на /v1/*, остальное — статическая страница.
-
 exehost.duckdns.org {
-    # API модели: все запросы к /v1/... уходят на локальную модель
-    # (handle, а не handle_path — путь /v1 сохраняется целиком)
-    handle /v1/* {
-        reverse_proxy localhost:8888
-    }
+	handle /v1/* {
+		reverse_proxy localhost:8888
+	}
 
-    # Только index.html по точному пути / — из текущей папки, где запущен Caddy
-    @home path /
-    handle @home {
-        root * .
-        file_server
-    }
+	@home path /
+	handle @home {
+		root * .
+		file_server
+	}
 
-    # Все остальные пути — понятный ответ 404 вместо пустой страницы
-    handle {
-        respond "404 — страница не найдена" 404
-    }
+	handle {
+		respond "404 — страница не найдена" 404
+	}
 }
